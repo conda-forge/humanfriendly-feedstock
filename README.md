@@ -3,11 +3,11 @@ About humanfriendly-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/humanfriendly-feedstock/blob/main/LICENSE.txt)
 
-Home: https://humanfriendly.readthedocs.org
+Home: https://humanfriendly.readthedocs.io/
 
 Package license: MIT
 
-Summary: Human friendly output for text interfaces using Python.
+Summary: Human friendly output for text interfaces using Python
 
 Current build status
 ====================
